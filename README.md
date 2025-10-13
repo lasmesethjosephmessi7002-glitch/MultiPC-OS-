@@ -104,5 +104,8 @@ This project is designed for quick technological demonstrations and showcases my
 👤 Author
 
 Lasme Seth Joseph Messi Emmanuel
-High school student (Terminale C), Passionate about aeronautics, mechanics, and technological innovation.
+High school student (Terminale C), Passionate about aeronautics, mechanics, and technological innovation. 
 📧 Email: lasmesethjosephmessi7002@gmail.com
+
+
+
